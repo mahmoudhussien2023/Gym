@@ -9,7 +9,7 @@ namespace Gym.Configurations
         public void Configure(EntityTypeBuilder<Plan> builder)
         {
             builder.Property(p => p.CreateAt).HasDefaultValueSql("GETDATE()");
-            builder.Property(p => p.price)
+            builder.Property(p => p.Price)
                .HasPrecision(10, 2);
 
             builder.ToTable(p =>

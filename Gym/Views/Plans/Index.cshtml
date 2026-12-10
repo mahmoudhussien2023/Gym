@@ -1,5 +1,5 @@
 ﻿
-@model IEnumerable<Plan>;
+@model IEnumerable<PlanViewModels>;
 
 @{
     ViewData["Title"] = "Plans";
@@ -47,7 +47,7 @@
                                     <span class="badge-r @(plan.IsActive ? "badge-ok" : "badge-mute" )">@(plan.IsActive  ? "IsActive" : "InActive")</span>
                                 </div>
                                
-                                <div class="plan-price">@plan.price.ToString("N0")<small>EGP</small></div>
+                                <div class="plan-price">@plan.Price.ToString("N0")<small>EGP</small></div>
                               
                                 <div class="plan-meta"><i class="bi bi-calendar-range"></i> @plan.DurationDays</div>
                                 

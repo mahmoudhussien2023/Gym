@@ -298,7 +298,8 @@ a {
     justify-content: space-between;
     gap: 20px;
     flex-wrap: wrap;
-    margin-bottom: 26px;
+  
+    margin: 0 0 26px 30px ;
 }
 
 .page-title {
