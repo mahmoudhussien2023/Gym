@@ -12,9 +12,9 @@ namespace Gym.Entities
 
         public string Phone { get; set; }
 
-        public DateTime DateOfBirth { get; set; }
+        public DateOnly DateOfBirth { get; set; }
 
-        public Gunder gunder { get; set; }
+        public Gender Gender { get; set; }
 
         public Address adress { get; set; }
     }

@@ -4,7 +4,7 @@
     {
     // create At
 
-        public string Photo {  get; set; }
+        public string? Photo {  get; set; }
 
         public ICollection<MemberShip> plans { get; set; }
     }

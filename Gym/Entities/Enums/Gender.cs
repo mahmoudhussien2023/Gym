@@ -2,7 +2,7 @@
 
 namespace Gym.Entities.Enums
 {
-    public enum Gunder
+    public enum Gender
     {
         Male = 1,
         Female

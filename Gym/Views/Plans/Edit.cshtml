@@ -3,7 +3,22 @@
 @{
     ViewData["Title"] = "Edit Plan";
 }
+@if (TempData["ErrorMessage"] is not null || TempData["successMessage"] is not null)
+{
+    <div class="toasts" role="status" aria-live="polite">
+        
+        @if (TempData["successMessage"] is not null)
+        {
+            <div class="toast-r"><i class="bi bi-check-circle-fill"></i><span>@TempData["successMessage"]</span><button type="button" aria-label="Close">&times;</button></div>
+        }
 
+
+        @if (TempData["ErrorMessage"] is not null)
+        {
+            <div class="toast-r error"><i class="bi bi-exclamation-circle-fill"></i><span>@TempData["ErrorMessage"]</span><button type="button" aria-label="Close">&times;</button></div>
+        }
+        </div>
+}
 <div class="page-head ">
     <div>
         <h1 class="page-title">Edit plan</h1>
@@ -52,3 +67,7 @@
 </form>
 </div>
 
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

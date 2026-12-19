@@ -1,9 +1,10 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace Gym.ViewModel
+namespace Gym.ViewModel.Plan
 {
     public class EditPlanViewModel
     {
+        [Display (Name="Plan")]
         public string PlanName { get; set; }
 
         [Required(ErrorMessage = "Description is required")]
